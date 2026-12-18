@@ -1,0 +1,33 @@
+name: ChayCore
+version: 1.0.0
+main: de.chey.core.ChayCore
+api-version: "1.21"
+description: Scoreboard, Geldsystem und Points fuer CHEY
+commands:
+  money:
+    description: Zeigt dein Geld an
+    aliases: [bal, balance]
+  pay:
+    description: Geld an einen Spieler senden
+    usage: /pay <Spieler> <Betrag>
+  points:
+    description: Zeigt deine Points an
+    aliases: [pts]
+  paypoints:
+    description: Points an einen Spieler senden
+    usage: /paypoints <Spieler> <Betrag>
+  eco:
+    description: Geld verwalten (nur OP)
+    usage: /eco <give|take|set|givepoints|takepoints|setpoints> <Spieler> <Betrag>
+    permission: chey.admin
+  setip:
+    description: IP im Scoreboard ändern (nur OP)
+    usage: /setip <Text>
+    permission: chey.admin
+  setname:
+    description: Servername im Scoreboard ändern (nur OP)
+    usage: /setname <Text>
+    permission: chey.admin
+permissions:
+  chey.admin:
+    default: op

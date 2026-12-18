@@ -1,0 +1,9 @@
+server-name: "CHEY"
+ip: "play.chey.de"
+points:
+  per-hour: 100
+  per-kill: 10
+keyall:
+  interval-minutes: 60
+  # Konsolen-Befehl, der bei jedem KeyAll ausgeführt wird (Platzhalter %player% = jeder Online-Spieler)
+  command: "crate key give %player% normal 1"
